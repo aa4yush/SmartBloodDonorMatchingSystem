@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Blood Donor Matching System</title>
+
+    <link rel="stylesheet"
+          href="/style.css?v=1">
+
+</head>
+
+<body>
+
+<div class="background-blood"></div>
+
+<div class="container">
+
+    <header>
+
+        <div class="medical-label">
+            EMERGENCY BLOOD NETWORK
+        </div>
+
+        <div class="logo">
+            +
+        </div>
+
+        <h1>
+            SMART BLOOD
+            <span>DONOR MATCHING</span>
+        </h1>
+
+        <p>
+            FIND COMPATIBLE BLOOD DONORS NEARBY
+        </p>
+
+    </header>
+
+
+    <section class="search-panel">
+
+        <div class="section-title">
+            FIND A DONOR
+        </div>
+
+        <form action="/match" method="get">
+
+            <div class="form-grid">
+
+                <div class="input-group">
+
+                    <label>
+                        PATIENT BLOOD GROUP
+                    </label>
+
+                    <select
+                            name="blood"
+                            required
+                    >
+
+                        <option value="">
+                            Select blood group
+                        </option>
+
+                        <option value="O+">O+</option>
+                        <option value="O-">O-</option>
+
+                        <option value="A+">A+</option>
+                        <option value="A-">A-</option>
+
+                        <option value="B+">B+</option>
+                        <option value="B-">B-</option>
+
+                        <option value="AB+">AB+</option>
+                        <option value="AB-">AB-</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>
+                        LOCATION
+                    </label>
+
+                    <select
+                            name="location"
+                            required
+                    >
+
+                        <option value="">
+                            Select location
+                        </option>
+
+                        <option value="Chennai">
+                            Chennai
+                        </option>
+
+                        <option value="Tambaram">
+                            Tambaram
+                        </option>
+
+                        <option value="Chengalpattu">
+                            Chengalpattu
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <button type="submit">
+
+                FIND COMPATIBLE DONORS
+
+                <span>
+                    →
+                </span>
+
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <section class="info-grid">
+
+        <div class="info-card">
+
+            <div class="info-icon">
+                🩸
+            </div>
+
+            <h3>
+                COMPATIBLE
+            </h3>
+
+            <p>
+                Matches donors according to
+                compatible blood groups.
+            </p>
+
+        </div>
+
+
+        <div class="info-card">
+
+            <div class="info-icon">
+                📍
+            </div>
+
+            <h3>
+                NEARBY
+            </h3>
+
+            <p>
+                Prioritizes donors based
+                on their location.
+            </p>
+
+        </div>
+
+
+        <div class="info-card">
+
+            <div class="info-icon">
+                ⚡
+            </div>
+
+            <h3>
+                AVAILABLE
+            </h3>
+
+            <p>
+                Available donors are
+                ranked first.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <section class="results">
+
+        <div class="results-header">
+
+            <div>
+
+                <div class="section-title">
+                    DONOR DATABASE
+                </div>
+
+                <h2>
+                    MATCH RESULTS
+                </h2>
+
+            </div>
+
+        </div>
+
+        <div class="result-placeholder">
+
+            <div class="large-drop">
+                +
+            </div>
+
+            <h3>
+                SEARCH FOR A DONOR
+            </h3>
+
+            <p>
+                Select a blood group and location
+                above to find compatible donors.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        <span>
+            SMART BLOOD DONOR MATCHING SYSTEM
+        </span>
+
+        <span>
+            EMERGENCY NETWORK
+        </span>
+
+    </footer>
+
+</div>
+
+</body>
+
+</html>
